@@ -1,1 +1,1 @@
-# Multiple Layers are Added To the Base Balloon To Make Each Balloon Catz Unique
+# Multiple Layers Added to the Base Balloon Make Each Balloon Catz Unique
