@@ -4,5 +4,7 @@ The first series of original hand-drawn Balloon Catz NFTs were launched on the *
 
 The second series of Balloon Catz launched on with **Balloon Catz Too** GIF NFTs in April 2022. 
 
-Balloon Catz Too 26 from the Balloon Catz Too collection at Sologenic
+_Balloon Catz Too 26_ from the **Balloon Catz Too** collection
 ![Blue Balloon Catz Too NFT with small pointy red ears, whiskers, heart nose on blue nite background](https://storage.googleapis.com/nft-assets-public/data/rpicGCfgfqYnqqkSAcQhxyWSq9VCTxRB5K/023031516D5256674E4654393939393800000000)
+
+***
