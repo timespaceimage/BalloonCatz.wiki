@@ -1,6 +1,6 @@
-# 🎈🐱 collectible NFT art project 
+# 🎈🐱 Balloon Catz Debut as a Collectible NFT Art Project 
 
-The first series of original hand-drawn Balloon Catz NFTs were launched on the **[Sologenic](https://sologenic.org/nfts/marketplace)** NFT marketplace on March 23, 2022. There are 100 original **Balloon Catz** PNGs in 3 sets. In addition to these are an edition of 25 **Nite** breeds, plus 2 special edition **Founders**.
+The first series of original hand-drawn Balloon Catz NFTs launched on the **[Sologenic](https://sologenic.org/nfts/marketplace)** NFT marketplace March 23rd, 2022. There are 100 original **Balloon Catz** PNGs in 3 sets. In addition to these are an edition of 25 **Nite** breeds, plus 2 special edition **Founders**.
 
 The second series of Balloon Catz launched on with **Balloon Catz Too** GIF NFTs in April 2022. 
 
