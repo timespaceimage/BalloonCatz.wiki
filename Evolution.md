@@ -1,4 +1,4 @@
-# Evolution is What Makes Every Balloon Catz Diverse
+# Evolution is What Makes Balloon Catz Collections Diverse
 
 The first series of Balloon Catz were drawn in the [Procreate](https://procreate.art/) application on an iPad Pro 2017 with an Apple Pencil in one frenzied night.  The PNG files were released as NFTs the next day.
 
