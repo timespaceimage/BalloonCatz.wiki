@@ -1,1 +1,2 @@
-# Different Layers Added to the Base Balloon Render Each Balloon Catz Unique
+# A Variety of Different Layers Added to the Base Balloon Render Each Balloon Catz Unique
+## Layers can choice of be balloon colour, eyes, noses, ears, hair, and various accessories as well as backgrounds. 
