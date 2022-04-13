@@ -1,6 +1,6 @@
 # A Variety of Different Layers Added to the Base Balloon Render Each Balloon Catz Unique
 ## Layers can be a choice of balloon colour, eyes, noses, ears, hair, and various accessories as well as backgrounds. 
 
-![Screenshot of Balloon Catz Jazzi Procreate Project](https://drive.google.com/file/d/1eK0FvTLQvwRbMv1MiuHqJeFl4_3P-qgT/view?usp=sharing)
+![Screenshot of Balloon Catz Procreate Project](https://r.mobirisesite.com/200201/assets/images/img-318.png)
 
-Screenshot of _Balloon Catz Jazzi_ Procreate Project
+Screenshot of _Balloon Catz_ Procreate Project
