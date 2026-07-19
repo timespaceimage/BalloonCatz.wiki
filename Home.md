@@ -3,7 +3,7 @@
 
 The Balloon Catz community seeks to inspire - and is inspired by - creative digital expression. 
 
-We're happy to explore and promote creative and artistic use of cryptocurrency blockchains such as [XRPL](https://xrpl.org/index.html)!
+We like to explore and promote creative and playful artistic use of serious cryptocurrency blockchains such as [XRPL](https://xrpl.org/index.html)!
 
 ![Balloon Catz 98 NFT - blue with halo on white sky background](https://storage.googleapis.com/nft-assets-public/data/rKCzGVkmj5xCjBnPmARkQB331KwKvovLnM/023031516D5566664E4654353639393400000000)
 
