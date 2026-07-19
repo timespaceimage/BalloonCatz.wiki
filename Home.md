@@ -1,5 +1,5 @@
 # Playful and Unique Balloon Catz NFTs on the XRPL Blockchain
-## 🎈🐱 Balloon Catz are playful and unique NFTs available for adoption at the [Sologenic](https://sologenic.org/profile/timespaceimage) marketplace on the XRPL.
+## 🎈🐱 Balloon Catz are playful and unique NFTs -- originally available for adoption at the [Sologenic](https://sologenic.org/profile/timespaceimage) marketplace using XLS-14d on the XRPL -- that continue to evolve through different collections.
 
 The [BalloonCatz.xyz](http://balloncatz.xyz) community seeks to inspire - and is inspired by - creative digital expression. 
 
